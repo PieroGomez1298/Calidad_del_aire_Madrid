@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Datos
+*.csv
+*.parquet
+*.txt
+*.xlsx
+*.db
+
+# Configuración de VS Code
+.vscode/

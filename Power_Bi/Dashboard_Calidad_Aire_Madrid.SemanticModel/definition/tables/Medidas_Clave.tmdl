@@ -1,0 +1,48 @@
+table Medidas_Clave
+	lineageTag: 95bdd1f5-b026-4235-a6dd-f753e7ea1a56
+
+	measure '% Aire Limpio' =
+			
+			VAR DiasBuenos = [Días Aire Limpio]
+			VAR Total = [Total Mediciones]
+			RETURN
+			DIVIDE(DiasBuenos, Total, 0)
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: c679926c-d4a6-4a47-b423-0144369ccff8
+
+	measure '% Aire Peligroso' =
+			
+			VAR DiasMalos = [Días Aire Peligroso]
+			VAR Total = [Total Mediciones]
+			RETURN
+			DIVIDE(DiasMalos, Total, 0)
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 84e569e6-a026-4135-8355-d614727398d1
+
+	measure 'Promedio Contaminación' = AVERAGE(VW_CalidadAire_Analisis[VALOR])
+		lineageTag: 18bd3d25-b002-4a1d-88ac-7d6243c826be
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Column1
+		dataType: string
+		isHidden
+		lineageTag: 5b7b98ea-afca-4751-96f9-6e41e98acbaa
+		summarizeBy: none
+		sourceColumn: Column1
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Medidas_Clave = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

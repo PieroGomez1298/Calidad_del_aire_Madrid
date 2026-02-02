@@ -1,0 +1,42 @@
+table Medidas_Colores
+	lineageTag: e93e2cde-2631-45d1-a485-6be26dc29ffc
+
+	measure 'Color Aire Limpio' =
+			
+			VAR DiasLimpios = [Días Aire Limpio]
+			RETURN
+			SWITCH(TRUE(),
+			    DiasLimpios >= 300, "#006400",  -- Verde Oscuro (Excelente, >300 días limpios al año)
+			    DiasLimpios >= 200, "#32CD32",  -- Verde Lima (Bueno)
+			    "#FFA500"                       -- Naranja (Regular/Pocos días limpios)
+			)
+		lineageTag: f7c12494-6800-4ae9-a353-f4f5c3db6423
+
+	measure 'Color Semáforo' =
+			
+			VAR DiasMalos = [Días Aire Peligroso] -- Usamos la medida de conteo, NO el promedio
+			RETURN
+			SWITCH(TRUE(),
+			    DiasMalos >= 50, "#FF0000",  -- Si hubo más de 50 días malos al año -> ROJO (Muy grave)
+			    DiasMalos >= 20, "#FFA500",  -- Entre 20 y 50 días -> NARANJA (Preocupante)
+			    "#008000"                    -- Menos de 20 días -> VERDE (Aceptable)
+			)
+		lineageTag: 3088fdee-e595-496f-a0a7-6a0847674299
+
+	measure 'Color Tendencia' =
+			
+			IF([Variación Dinámica Valor] > 0, "#FF0000", "#008000") -- Rojo si sube (>0), Verde si baja
+		lineageTag: 79b002e9-f75d-41b6-838a-0859e67941ed
+
+	partition Medidas_Colores = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

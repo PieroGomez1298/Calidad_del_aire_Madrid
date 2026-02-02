@@ -1,0 +1,2486 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "VW_calidad_aire_analisis": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "VW calidad aire analisis": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "VW_CalidadAire_Analisis": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis.fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "ConceptualProperty": "FECHA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "VW_calidad_aire_analisis.fecha.date_hierarchy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "VariationSource": "FECHA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha date hierarchy": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date hierarchy": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "VW_calidad_aire_analisis.fecha.year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "VariationSource": "FECHA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "VW_calidad_aire_analisis.fecha.quarter": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "VariationSource": "FECHA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Quarter"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha quarter": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "quarter": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha qtr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.833
+			          }
+			        },
+			        {
+			          "qtr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.818
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "VW_calidad_aire_analisis.fecha.month": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "VariationSource": "FECHA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Month"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "VW_calidad_aire_analisis.fecha.day": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "VariationSource": "FECHA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Day"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha day": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "day": {
+			            "State": "Generated"
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "VW_calidad_aire_analisis.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "ConceptualProperty": "Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Año": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis.me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "ConceptualProperty": "Mes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "me": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis.nombre_me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "ConceptualProperty": "Nombre_Mes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombre me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Nombre_Mes": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis.nombre_estacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "ConceptualProperty": "Nombre_Estacion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nombre estacion": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Nombre_Estacion": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Estación": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis.ID_estacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "ConceptualProperty": "ID_Estacion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ID estacion": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_Estacion": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification estacion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity estacion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier estacion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential estacion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis.latitud": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "ConceptualProperty": "Latitud"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "latitud": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis.longitud": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "ConceptualProperty": "Longitud"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "longitud": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis.contaminante": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "ConceptualProperty": "Contaminante"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "contaminante": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis.formula": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "ConceptualProperty": "Formula"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "formula": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "formulation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "formulary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "method": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "recipe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "prescription": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "procedure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "principle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "plan": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "rule": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "blueprint": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis.unidad": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "ConceptualProperty": "Unidad"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "unidad": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis.valor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "ConceptualProperty": "VALOR"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "courage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "bravery": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "heroism": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "fearlessness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "boldness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "gallantry": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "lionheartedness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pluck": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "spirit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "nerve": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis.calidad_aire": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "ConceptualProperty": "Calidad_Aire"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "calidad aire": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Calidad_Aire": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis.indice_peligrosidad": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VW_CalidadAire_Analisis",
+			          "ConceptualProperty": "Indice_Peligrosidad"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "indice peligrosidad": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Indice_Peligrosidad": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_clave.promedio_contaminación": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas_Clave",
+			          "ConceptualProperty": "Promedio Contaminación"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "promedio contaminación": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Promedio Contaminación µg/m³": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_transitoria.días_aire_peligroso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas_Transitorias",
+			          "ConceptualProperty": "Días Aire Peligroso"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "días aire peligroso": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_colore.color_semáforo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas_Colores",
+			          "ConceptualProperty": "Color Semáforo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "color semáforo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_transitoria.días_aire_limpio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas_Transitorias",
+			          "ConceptualProperty": "Días Aire Limpio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "días aire limpio": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_colore.color_aire_limpio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas_Colores",
+			          "ConceptualProperty": "Color Aire Limpio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "color aire limpio": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_transitoria.total_mediciones": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas_Transitorias",
+			          "ConceptualProperty": "Total Mediciones"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total mediciones": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate medicione": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall medicione": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_clave.aire_peligroso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas_Clave",
+			          "ConceptualProperty": "% Aire Peligroso"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% aire peligroso": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage aire peligroso": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct aire peligroso": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_clave.aire_limpio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas_Clave",
+			          "ConceptualProperty": "% Aire Limpio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% aire limpio": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage aire limpio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct aire limpio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "medida.promedio_año_anterior": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Promedio Año Anterior"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "promedio año anterior": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.aire_peligroso_año_anterior": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "% Aire Peligroso (Año Anterior)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% aire peligroso (año anterior)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "% aire peligroso": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "medida.variación_vs_año_anterior": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Variación vs Año Anterior"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "variación vs año anterior": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_colore.color_tendencia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas_Colores",
+			          "ConceptualProperty": "Color Tendencia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "color tendencia": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.variación_dinámica_valor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Variación Dinámica Valor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "variación dinámica valor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "variación dinámica courage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "variación dinámica bravery": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "variación dinámica heroism": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "variación dinámica fearlessness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "variación dinámica boldness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "variación dinámica gallantry": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "variación dinámica lionheartedness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "variación dinámica pluck": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "variación dinámica spirit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "variación dinámica nerve": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        }
+			      ]
+			    },
+			    "medida.etiqueta_tendencia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Etiqueta Tendencia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "etiqueta tendencia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Variación Interanual": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.contaminante_dominante": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Contaminante Dominante"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "contaminante dominante": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.valor_contaminante_dominante": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Valor Contaminante Dominante"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor contaminante dominante": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Principal Contaminante": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_clave": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas_Clave"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medidas clave": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "medida clave": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "Medidas_Clave": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_clave.column_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas_Clave",
+			          "ConceptualProperty": "Column1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "column 1": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Column1": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_colore": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas_Colores"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medidas colore": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "medida colore": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "Medidas_Colores": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_transitoria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas_Transitorias"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medidas transitoria": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "medida transitoria": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "Medidas_Transitorias": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "VW_calidad_aire_analisis_fecha_date_hierarchy_has_VW_calidad_aire_analisis_fecha_day": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis.fecha.date_hierarchy": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.fecha.date_hierarchy"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.fecha.day": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.fecha.day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis.fecha.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.fecha.day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fecha_date_hierarchies_have_fecha_days"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_fecha_date_hierarchy_has_VW_calidad_aire_analisis_fecha_month": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis.fecha.date_hierarchy": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.fecha.date_hierarchy"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.fecha.month": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.fecha.month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis.fecha.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.fecha.month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fecha_date_hierarchies_have_fecha_months"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_fecha_date_hierarchy_has_VW_calidad_aire_analisis_fecha_quarter": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis.fecha.date_hierarchy": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.fecha.date_hierarchy"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.fecha.quarter": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.fecha.quarter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis.fecha.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.fecha.quarter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fecha_date_hierarchies_have_fecha_quarters"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_fecha_date_hierarchy_has_VW_calidad_aire_analisis_fecha_year": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis.fecha.date_hierarchy": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.fecha.date_hierarchy"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.fecha.year": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.fecha.year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis.fecha.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.fecha.year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fecha_date_hierarchies_have_fecha_years"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_fecha_has_date_hierarchy": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis.fecha": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.fecha"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.fecha.date_hierarchy": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.fecha.date_hierarchy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis.fecha"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.fecha.date_hierarchy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fechas_have_fecha_date_hierarchies"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_medida_valor_contaminante_dominante": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "medida.valor_contaminante_dominante": {
+			          "Target": {
+			            "Entity": "medida.valor_contaminante_dominante"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "medida.valor_contaminante_dominante"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_valor_contaminante_dominante"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_medida_contaminante_dominante": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "medida.contaminante_dominante": {
+			          "Target": {
+			            "Entity": "medida.contaminante_dominante"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "medida.contaminante_dominante"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_contaminante_dominante"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_medida_etiqueta_tendencia": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "medida.etiqueta_tendencia": {
+			          "Target": {
+			            "Entity": "medida.etiqueta_tendencia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "medida.etiqueta_tendencia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_etiqueta_tendencia"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_medida_variación_dinámica_valor": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "medida.variación_dinámica_valor": {
+			          "Target": {
+			            "Entity": "medida.variación_dinámica_valor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "medida.variación_dinámica_valor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_variación_dinámica_valor"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_medidas_colore_color_tendencia": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "medidas_colore.color_tendencia": {
+			          "Target": {
+			            "Entity": "medidas_colore.color_tendencia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "medidas_colore.color_tendencia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_color_tendencia"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_medida_variación_vs_año_anterior": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "medida.variación_vs_año_anterior": {
+			          "Target": {
+			            "Entity": "medida.variación_vs_año_anterior"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "medida.variación_vs_año_anterior"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_variación_vs_año_anterior"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_medida_aire_peligroso_año_anterior": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "medida.aire_peligroso_año_anterior": {
+			          "Target": {
+			            "Entity": "medida.aire_peligroso_año_anterior"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "medida.aire_peligroso_año_anterior"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have__aire_peligroso_año_anterior"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_medida_promedio_año_anterior": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "medida.promedio_año_anterior": {
+			          "Target": {
+			            "Entity": "medida.promedio_año_anterior"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "medida.promedio_año_anterior"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_promedio_año_anterior"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_medidas_clave_aire_limpio": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "medidas_clave.aire_limpio": {
+			          "Target": {
+			            "Entity": "medidas_clave.aire_limpio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "medidas_clave.aire_limpio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have__aire_limpio"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_medidas_clave_aire_peligroso": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "medidas_clave.aire_peligroso": {
+			          "Target": {
+			            "Entity": "medidas_clave.aire_peligroso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "medidas_clave.aire_peligroso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have__aire_peligroso"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_medidas_transitoria_total_mediciones": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "medidas_transitoria.total_mediciones": {
+			          "Target": {
+			            "Entity": "medidas_transitoria.total_mediciones"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "medidas_transitoria.total_mediciones"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_total_mediciones"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_medidas_colore_color_aire_limpio": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "medidas_colore.color_aire_limpio": {
+			          "Target": {
+			            "Entity": "medidas_colore.color_aire_limpio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "medidas_colore.color_aire_limpio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_color_aire_limpio"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_medidas_transitoria_días_aire_limpio": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "medidas_transitoria.días_aire_limpio": {
+			          "Target": {
+			            "Entity": "medidas_transitoria.días_aire_limpio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "medidas_transitoria.días_aire_limpio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_días_aire_limpio"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_medidas_colore_color_semáforo": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "medidas_colore.color_semáforo": {
+			          "Target": {
+			            "Entity": "medidas_colore.color_semáforo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "medidas_colore.color_semáforo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_color_semáforo"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_medidas_transitoria_días_aire_peligroso": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "medidas_transitoria.días_aire_peligroso": {
+			          "Target": {
+			            "Entity": "medidas_transitoria.días_aire_peligroso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "medidas_transitoria.días_aire_peligroso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_días_aire_peligroso"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_medidas_clave_promedio_contaminación": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "medidas_clave.promedio_contaminación": {
+			          "Target": {
+			            "Entity": "medidas_clave.promedio_contaminación"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "medidas_clave.promedio_contaminación"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_promedio_contaminación"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_indice_peligrosidad": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.indice_peligrosidad": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.indice_peligrosidad"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.indice_peligrosidad"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_indice_peligrosidads"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_calidad_aire": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.calidad_aire": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.calidad_aire"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.calidad_aire"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_calidad_aires"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_valor": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.valor": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.valor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.valor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_valor"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_unidad": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.unidad": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.unidad"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.unidad"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_unidads"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_formula": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.formula": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.formula"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.formula"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_formulae"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_contaminante": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.contaminante": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.contaminante"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.contaminante"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_contaminantes"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_longitud": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.longitud": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.longitud"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.longitud"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_longituds"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_latitud": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.latitud": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.latitud"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.latitud"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_latituds"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_ID_estacion": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.ID_estacion": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.ID_estacion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.ID_estacion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_ID_estacions"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_nombre_estacion": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.nombre_estacion": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.nombre_estacion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.nombre_estacion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_nombre_estacions"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_nombre_me": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.nombre_me": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.nombre_me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.nombre_me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_nombre_me"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_me": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.me": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_me"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.ano": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_anos"
+			        }
+			      ]
+			    },
+			    "VW_calidad_aire_analisis_has_fecha": {
+			      "Binding": {
+			        "ConceptualEntity": "VW_CalidadAire_Analisis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "VW_calidad_aire_analisis": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis"
+			          }
+			        },
+			        "VW_calidad_aire_analisis.fecha": {
+			          "Target": {
+			            "Entity": "VW_calidad_aire_analisis.fecha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "VW_calidad_aire_analisis"
+			            },
+			            "Object": {
+			              "Role": "VW_calidad_aire_analisis.fecha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "VW_calidad_aire_analisises_have_fechas"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

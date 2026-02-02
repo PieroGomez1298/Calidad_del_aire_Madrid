@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Dashboard_Calidad_Aire_Madrid"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2848a3cf-19c2-4e88-886c-cca6fea8305a"
+  }
+}

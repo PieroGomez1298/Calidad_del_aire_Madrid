@@ -1,0 +1,146 @@
+table VW_CalidadAire_Analisis
+	lineageTag: 29911793-56b5-4082-97e5-8d058a4f7a32
+
+	column FECHA
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: acc3ecd1-dbc6-48f5-bbe1-1262ce8ad5cb
+		summarizeBy: none
+		sourceColumn: FECHA
+
+		variation Variation
+			isDefault
+			relationship: 43da9e49-ffb6-48bd-8fc9-e1d727201901
+			defaultHierarchy: LocalDateTable_177a9c37-61b9-4e89-9e73-84aca3e919b9.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Ano
+		dataType: int64
+		formatString: 0
+		lineageTag: 9d161bad-6d4b-429f-8f3b-a96e3a71c770
+		summarizeBy: sum
+		sourceColumn: Ano
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mes
+		dataType: int64
+		formatString: 0
+		lineageTag: 451c0b5d-3daf-45d2-bb47-4d0ba48bfa9f
+		summarizeBy: sum
+		sourceColumn: Mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nombre_Mes
+		dataType: string
+		lineageTag: b07ad7a4-0c5f-4ca5-9976-b8e135a32255
+		summarizeBy: none
+		sourceColumn: Nombre_Mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nombre_Estacion
+		dataType: string
+		lineageTag: 73595b92-7335-489c-82c3-d85dd1f9c094
+		summarizeBy: none
+		sourceColumn: Nombre_Estacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Estacion
+		dataType: int64
+		formatString: 0
+		lineageTag: 20649812-2064-4ae2-9c11-9b89466f861a
+		summarizeBy: sum
+		sourceColumn: ID_Estacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column Latitud
+		dataType: double
+		lineageTag: 48dd3fff-09e9-4b73-b3d4-b1da3dec915e
+		summarizeBy: sum
+		sourceColumn: Latitud
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Longitud
+		dataType: double
+		lineageTag: 955a506f-23e1-49de-b232-c0f2091f4ccb
+		summarizeBy: sum
+		sourceColumn: Longitud
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Contaminante
+		dataType: string
+		lineageTag: d1ab430d-863e-45d0-aeba-325d850ab287
+		summarizeBy: none
+		sourceColumn: Contaminante
+
+		annotation SummarizationSetBy = Automatic
+
+	column Formula
+		dataType: string
+		lineageTag: f1a7c621-526b-42bd-90b9-d547e5e57958
+		summarizeBy: none
+		sourceColumn: Formula
+
+		annotation SummarizationSetBy = Automatic
+
+	column Unidad
+		dataType: string
+		lineageTag: 9a8cb992-ab4d-4c2d-93cc-0a18cc7364c3
+		summarizeBy: none
+		sourceColumn: Unidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column VALOR
+		dataType: double
+		lineageTag: 3bef085a-4a93-4a7a-a5d0-cdbb3be691ed
+		summarizeBy: sum
+		sourceColumn: VALOR
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Calidad_Aire
+		dataType: string
+		lineageTag: 6fadb444-9539-4421-9e6a-4409baadaa1f
+		summarizeBy: none
+		sourceColumn: Calidad_Aire
+
+		annotation SummarizationSetBy = Automatic
+
+	column Indice_Peligrosidad
+		dataType: int64
+		formatString: 0
+		lineageTag: f5eb41fc-9b92-4fb3-a6ba-594495c63c1a
+		summarizeBy: sum
+		sourceColumn: Indice_Peligrosidad
+
+		annotation SummarizationSetBy = Automatic
+
+	partition VW_CalidadAire_Analisis = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("LAPTOP-4O82M3E9\SQLEXPRESS", "CalidadAire"),
+				    dbo_VW_CalidadAire_Analisis = Source{[Schema="dbo",Item="VW_CalidadAire_Analisis"]}[Data]
+				in
+				    dbo_VW_CalidadAire_Analisis
+
+	annotation PBI_ResultType = Table
+

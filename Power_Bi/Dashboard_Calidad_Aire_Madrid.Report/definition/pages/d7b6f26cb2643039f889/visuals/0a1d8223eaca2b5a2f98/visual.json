@@ -1,0 +1,105 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "0a1d8223eaca2b5a2f98",
+  "position": {
+    "x": 16,
+    "y": 876.00000000000011,
+    "z": 10001,
+    "height": 64,
+    "width": 1248,
+    "tabOrder": 10001
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Se evidencia una "
+                  },
+                  {
+                    "value": "mejora progresiva",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": " en la calidad del aire. Los niveles de Dióxido de Nitrógeno ("
+                  },
+                  {
+                    "value": "NO2",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "), que históricamente dominaba el ranking, observamos cómo el Ozono ("
+                  },
+                  {
+                    "value": "O3",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": ") ha ganado protagonismo en periodos recientes. El sistema ha detectado que estaciones como "
+                  },
+                  {
+                    "value": "Cuatro Caminos",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": " o "
+                  },
+                  {
+                    "value": "Escuelas Aguirre",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": " presentan la mayor probabilidad recurrente de aire peligroso. Mientras que "
+                  },
+                  {
+                    "value": "El Pardo",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": " o "
+                  },
+                  {
+                    "value": "Casa de Campo ",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "se mantienen consistentemente por encima del "
+                  },
+                  {
+                    "value": "95%",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": ", validando la importancia de los anillos forestales como barrera protectora."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

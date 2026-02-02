@@ -1,0 +1,126 @@
+table Medidas
+	lineageTag: 49ba31b6-bb2f-469b-af4d-3d2e7f6bab78
+
+	measure 'Promedio Año Anterior' = CALCULATE([Promedio Contaminación], SAMEPERIODLASTYEAR(VW_CalidadAire_Analisis[FECHA]))
+		lineageTag: 0c53449b-557a-4929-b08f-bd301900eca9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '% Aire Peligroso (Año Anterior)' = ```
+			
+			CALCULATE(
+			    [% Aire Peligroso], 
+			    SAMEPERIODLASTYEAR(VW_CalidadAire_Analisis[FECHA])
+			)
+			```
+		lineageTag: 37954d3d-a75f-465c-8317-ae8a5a92ef50
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Variación vs Año Anterior' =
+			
+			VAR Actual = [% Aire Peligroso]
+			VAR Anterior = [% Aire Peligroso (Año Anterior)]
+			RETURN
+			IF(ISBLANK(Anterior), BLANK(), Actual - Anterior)
+		lineageTag: a918bd13-9a93-4d6c-8e56-47a05adb9908
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Variación Dinámica Valor' = ```
+			
+			VAR AnoMax = MAX(VW_CalidadAire_Analisis[Ano])
+			VAR AnoMin = MIN(VW_CalidadAire_Analisis[Ano])
+			VAR HayMultiplesAnos = AnoMax <> AnoMin
+			
+			-- 1. Valor del Año Más Reciente (El "Actual")
+			VAR ValorReciente = 
+			    CALCULATE(
+			        [% Aire Peligroso], 
+			        VW_CalidadAire_Analisis[Ano] = AnoMax
+			    )
+			
+			-- 2. Valor de Referencia (El "Anterior" o "Comparativo")
+			VAR ValorAnterior = 
+			    IF(
+			        HayMultiplesAnos,
+			        -- ESCENARIO A: Usuario seleccionó 2010 y 2025. Comparamos contra 2010.
+			        CALCULATE(
+			            [% Aire Peligroso], 
+			            VW_CalidadAire_Analisis[Ano] = AnoMin
+			        ),
+			        -- ESCENARIO B: Usuario seleccionó solo 2025. Comparamos contra 2024 (usando ALL para saltar el filtro).
+			        CALCULATE(
+			            [% Aire Peligroso], 
+			            ALL(VW_CalidadAire_Analisis[Ano]), -- ¡Truco clave! Quitamos el filtro solo del Año
+			            VW_CalidadAire_Analisis[Ano] = AnoMax - 1
+			        )
+			    )
+			
+			RETURN
+			    IF(ISBLANK(ValorAnterior), BLANK(), ValorReciente - ValorAnterior)
+			```
+		lineageTag: c7e29567-35b6-478a-bec3-7992c05ec7af
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Etiqueta Tendencia' = ```
+			
+			VAR Dif = [Variación Dinámica Valor]
+			VAR AnoMax = MAX(VW_CalidadAire_Analisis[Ano])
+			VAR AnoMin = MIN(VW_CalidadAire_Analisis[Ano])
+			VAR TextoComparativo = 
+			    IF(AnoMax <> AnoMin, 
+			       " vs " & AnoMin, -- Si compara 2 años: "vs 2010"
+			       " vs " & AnoMin - 1 -- Si es uno solo: "vs Año Anterior"
+			    )
+			
+			RETURN
+			SWITCH(TRUE(),
+			    ISBLANK(Dif), "Sin datos previos",
+			    Dif > 0, "▲ +" & FORMAT(Dif, "0.00%") & TextoComparativo, -- Subió (Malo)
+			    Dif < 0, "▼ " & FORMAT(Dif, "0.00%") & TextoComparativo,  -- Bajó (Bueno)
+			    "Sin Cambios"
+			)
+			```
+		lineageTag: 5a3e3fdb-41d3-4737-b9a4-aa1e2e892c3e
+
+	measure 'Contaminante Dominante' = ```
+			
+			VAR Ranking = 
+			    TOPN(
+			        1, 
+			        VALUES(VW_CalidadAire_Analisis[Formula]), -- Lista única de fórmulas (NO2, O3, etc.)
+			        CALCULATE(AVERAGE(VW_CalidadAire_Analisis[VALOR]), VW_CalidadAire_Analisis[Indice_Peligrosidad] <> 0), -- Criterio: El que tenga mayor valor promedio
+			        DESC
+			    )
+			RETURN
+			    MAXX(Ranking, VW_CalidadAire_Analisis[Formula])
+			```
+		lineageTag: 10fbf365-a38c-4f31-bc28-2d6c2397a61c
+
+	measure 'Valor Contaminante Dominante' = ```
+			
+			VAR TopGas = [Contaminante Dominante]
+			VAR Valor = 
+			    CALCULATE(
+			        AVERAGE(VW_CalidadAire_Analisis[VALOR]),
+			        VW_CalidadAire_Analisis[Formula] = TopGas
+			    )
+			RETURN
+			    FORMAT(Valor, "0.0") & " µg/m³" & " " & [Contaminante Dominante]
+			```
+		lineageTag: ad27cb2a-4848-44f5-bb8c-46bba3cbc9dd
+
+	partition Medidas = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

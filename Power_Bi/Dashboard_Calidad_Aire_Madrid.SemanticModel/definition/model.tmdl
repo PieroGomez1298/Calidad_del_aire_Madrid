@@ -1,0 +1,24 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-PE
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["VW_CalidadAire_Analisis","Medidas","Medidas_Clave","Medidas_Colores","Medidas_Transitorias"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table VW_CalidadAire_Analisis
+ref table DateTableTemplate_4122c513-4b98-41b3-bb57-e007dbc2c096
+ref table LocalDateTable_177a9c37-61b9-4e89-9e73-84aca3e919b9
+ref table Medidas
+ref table Medidas_Clave
+ref table Medidas_Colores
+ref table Medidas_Transitorias
+
+ref cultureInfo en-US
+

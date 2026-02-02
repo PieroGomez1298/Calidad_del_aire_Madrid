@@ -1,0 +1,5 @@
+relationship 43da9e49-ffb6-48bd-8fc9-e1d727201901
+	joinOnDateBehavior: datePartOnly
+	fromColumn: VW_CalidadAire_Analisis.FECHA
+	toColumn: LocalDateTable_177a9c37-61b9-4e89-9e73-84aca3e919b9.Date
+
